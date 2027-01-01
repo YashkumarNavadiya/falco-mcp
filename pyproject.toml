@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "falco-mcp"
+version = "0.1.0"
+description = "Zero-dependency MCP server for Falco eBPF runtime security rules and validation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Yashkumar Navadiya"}]
+keywords = ["falco", "ebpf", "kubernetes", "runtime-security", "mcp"]
+dependencies = []
+
+[project.scripts]
+falco-mcp = "falco_mcp.server:main"
+
+[project.urls]
+Homepage = "https://mcprush.com/yashkumarnavadiya/falco-mcp"
+Repository = "https://github.com/YashkumarNavadiya/falco-mcp"
+Issues = "https://github.com/YashkumarNavadiya/falco-mcp/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

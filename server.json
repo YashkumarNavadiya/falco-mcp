@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.YashkumarNavadiya/falco-mcp",
+  "title": "falco-mcp",
+  "description": "Zero-dependency MCP server for Falco eBPF runtime security rules and validation.",
+  "repository": {
+    "url": "https://github.com/YashkumarNavadiya/falco-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "falco-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FALCO_MCP_ALLOWED_ROOTS",
+          "description": "Optional path-separated allowed root directories",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "FALCO_MCP_BIN",
+          "description": "Optional path override for falco",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
